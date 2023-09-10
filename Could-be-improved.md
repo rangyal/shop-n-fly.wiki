@@ -3,4 +3,4 @@
 * The app is using [`mui-color-input`](https://viclafouch.github.io/mui-color-input/) as the color picker component. This was the first one I have found, that is working well with MUI v5. There might be more advanced alternatives. Also, a color picker with accessible color palettes should be considered in the future.
 * The [NumberInput](https://github.com/rangyal/shop-n-fly/blob/main/src/components/base/NumberInput.tsx) was created because there is no number input in the MUI component library currently ([there is]((https://mui.com/base-ui/react-number-input/)), but there is no stable release of it yet).
 * Implemented own [`useResizeObserver`](https://github.com/rangyal/shop-n-fly/blob/main/src/utils/useResizeObserver.ts). Since it is used in only one place, it is fine. There are more robust 3rd party libraries for this.
-* Currently, the test coverage is 0%. 😱
+* More tests should be added
